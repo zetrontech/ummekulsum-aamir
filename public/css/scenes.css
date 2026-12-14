@@ -340,3 +340,11 @@ img.section-bg{
   opacity:1;transform:none;
 }
 .scene--hero.loaded.text-ready > .scroll-indicator{opacity:1}
+
+/* Your presence is our blessing (client request) */
+.blessing-scene{min-height:0!important;height:auto!important;padding:56px 0 0!important;overflow:hidden;background:#FBF6EC}
+.blessing-scene .section-overlay{display:none}
+.blessing-scene .section-content{min-height:0!important;padding:0 20px!important;position:relative;z-index:3}
+.blessing-scene .sec-head{margin-bottom:0}
+.blessing-scene .sec-title{color:#6b5536;font-size:clamp(38px,11vw,52px);line-height:1.08;font-weight:400}
+.blessing-hands{position:relative;z-index:2;display:block;width:100%;max-width:560px;height:auto;margin:-36px auto 0;-webkit-mask-image:linear-gradient(transparent 0%,#000 16%);mask-image:linear-gradient(transparent 0%,#000 16%)}
